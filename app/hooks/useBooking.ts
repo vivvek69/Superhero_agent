@@ -112,7 +112,7 @@ export const useBooking = () => {
       setResult({
         ...response,
         assigned_worker:
-          response.assigned_worker || formData.worker_type,
+          response.assigned_worker || formData.worker_type  || "Not Assigned",
       });
     } catch (err: any) {
       console.error(err);
